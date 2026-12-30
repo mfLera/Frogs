@@ -1,0 +1,1256 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Лягушки</title>
+<script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=ErkOwDq1-RNFMcJsdnjak2aCgLw9hQ1ibBUcNSNTL0L_uxgbh9dJKXK2ulJCLv1ImgG3IihIIjvYhi_lPRxUJIjmoYSfm8MYz2WaazK_6hkPKnqbYOtlF7R0XNGW8Pn3SUPCLxFAsWoCH3E9z-JwTcEascKrHEmA6_DHDQQeyAhsEYhePUxJW6O-imtC81AteggdS6zEavHRhbP5_FbJTerHSyHCafDte6NMl-32bpeUvbhDpj8Lsk-jIK4s0sbPUG5r6nR0L_yjpnEgq-tqWvwaAxcf_IQkClNtSV9dZXLnhKvdO9GoQX0YdmXz4RGpzDcRv13S6HOj-a_kF50sRRcAMgM1TZJ1aAJz81HQZpd0JrLvGXToXXLMQVpMj7hXB9oNxBb3MX-zS5xsfKdKrZIe3Q8W1XIp2GZY6IpHAzX7EKr4WeYxGkwI1QLVJXurbAjjrGKCJ-EbQETyBPeCL5NmAWOx8wsd7R89bBpNA0DkjhUSv3TzFCG3YrGPv8ECoEtILxcOIrPT-pP4aurmI4gLzu45DP1Sm6h3Z3xEDdojbO9-eMHx9EP4AoYSaLNKhGXw9TOMUgglA2mS4Ui9rBqHO5uU3Yzgp5BXFywsdZ_OiRuVCSdQ2npWhSeJCJCwSGV_lq00cMOtugpCO4ud2iGUFFpQ2H0oIqW0YfH6F1aL13lRJ93-0Mssw6nYnOCW6mbz1ex1_qfi15BCMsNBEe8RvSxjQQvJGWCgTce3J5Wa4hrHaEApKHPyye6Y-zhBZkPubscFyBReN8ez1x9I-TiIP5rL77JIxvk04MECsQPOCZFHwjgPuWTqhkBNyDCxtltGtc_BaTmlCLBXT3TpqOpaiFMn-aED8Q5lgPHiesLYIazda3xfbMcoX-iOk7CAlFoUqFE8LnrVjT-RQ8bOlOHHwSy1UqC6Rttee2vYpQU" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://gc.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9tZHMuc3RvcmFnZS55YW5kZXgubmV0L3JkaXNrLzJkN2ViNDcxZmVkNWM4OWNkY2Y3ZThkMzg0ODNhZTc3Njg2OWQ2MmMzZTBlMmQ3ODU0OTExMWVjNDY5NjUxMmYvNmIzNGNmMGIvUm5aSk9FTXY0SVhBZVV2MkpkclBZcEJmQy1IQ1FiTDBqSVNQTy1LRlUyS3l1NUlIRjhiZGEycHp1SlU5a1I4dGhTUE0tSjBrWVg4d1E5RG5YcDRqUFE9PT91aWQ9MzI4Mzc2OTMxJmZpbGVuYW1lPWZyb2dzX3YxLjhfc2lsZW50X3BsYWNlbWVudC5odG1sJmRpc3Bvc2l0aW9uPWF0dGFjaG1lbnQmaGFzaD0mbGltaXQ9MCZjb250ZW50X3R5cGU9dGV4dCUyZmh0bWwmb3duZXJfdWlkPTMyODM3NjkzMSZmc2l6ZT00NTI3MSZoaWQ9YmJjOGY0OWE0MGJkZjJmNjY5NWZkZmFkNTRlMGUxYjUmbWVkaWFfdHlwZT1kZXZlbG9wbWVudCZ0a252PXYzJmlzX2RpcmVjdF96aXBfZXhwZXJpbWVudD0xJmV0YWc9YWIyOWQ1NGQ0MTkzN2ZkZmIwOWQxNGFiMjYzYjlhZGQmdHM9NjYzZDY4YzM5OThjMCZzPWNlMTZhM2I5MGY3MWM3ZDJkYjRjYzIzZWEwZDAxMDI3Y2ZhNWY5NjAyMTE1MjY3YTJmYmVjYjE0ZGNiOTM4Y2EmcGI9VTJGc2RHVmtYMThKOGZhYWVVTW5mVnhUMWo4b1JwUmdJLW1hdEZUNnJBX0ZpNk1xa05hTU84T1dWRDRpVUszSDgzRmhpcXVCcUw3OXlQZ1Ewc0RsQ1ltbWlnRWxtLXBaWGR2RmdrWlh0WWc"/><style>
+    * { box-sizing: border-box; }
+    :root {
+      --red: #ff5252;
+      --yellow: #ffca28;
+      --green: #66bb6a;
+      --blue: #42a5f5;
+      --purple: #ab47bc;
+      --white: #f5f5f5;
+      --water: #38a3d1;
+      /* Цвет подсветки хода — обновляется в JS под цвет игрока */
+      --hl: #ffca28;
+    }
+    body {
+      font-family: 'Trebuchet MS', 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(160deg, #cdeffd 0%, #8fd3f4 60%, #6fc2ea 100%);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 12px;
+      margin: 0;
+      color: #17323f;
+    }
+    h1 {
+      margin: 10px 0 12px;
+      font-size: 34px;
+      letter-spacing: 1px;
+      text-shadow: 0 2px 0 #ffffff, 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    #game-area {
+      display: grid;
+      grid-template-columns: minmax(300px, 420px) 210px;
+      gap: 18px;
+      max-width: 660px;
+      width: 100%;
+      align-items: start;
+    }
+    @media (max-width: 620px) {
+      #game-area { grid-template-columns: 1fr; }
+    }
+
+    /* ===== Пруд ===== */
+    #pond-wrap {
+      background: radial-gradient(ellipse at 30% 20%, #5ec3e8 0%, var(--water) 55%, #2b86b3 100%);
+      border-radius: 28px;
+      padding: 16px;
+      box-shadow: inset 0 4px 18px rgba(0,0,0,0.25), 0 8px 20px rgba(0,0,0,0.18);
+      position: relative;
+      overflow: hidden;
+    }
+    #pond-wrap::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 20% 80%, rgba(255,255,255,0.12) 0 40px, transparent 41px),
+        radial-gradient(circle at 75% 30%, rgba(255,255,255,0.10) 0 60px, transparent 61px),
+        radial-gradient(circle at 60% 85%, rgba(255,255,255,0.08) 0 30px, transparent 31px);
+      pointer-events: none;
+    }
+
+    #pond {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 6px;
+      position: relative;
+    }
+
+    /* Клетка — прозрачный контейнер со слоями */
+    .cell {
+      aspect-ratio: 1;
+      position: relative;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    /* Номер на воде — бледный, пока кувшинки нет */
+    .num {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: bold;
+      color: rgba(255, 255, 255, 0.75);
+      font-size: clamp(11px, 2.4vw, 16px);
+      text-shadow: 0 1px 2px rgba(0, 40, 60, 0.4);
+      z-index: 2;
+      pointer-events: none;
+      transition: color 0.3s, text-shadow 0.3s;
+    }
+    .cell.has-pad .num {
+      color: rgba(10, 64, 26, 0.8);
+      text-shadow: 0 1px 0 rgba(255,255,255,0.5);
+    }
+
+    /* Кувшинка: случайный поворот и размер через CSS-переменные */
+    .pad {
+      position: absolute;
+      inset: -4%;
+      width: 108%;
+      height: 108%;
+      object-fit: contain;
+      pointer-events: none;
+      z-index: 1;
+      animation: pad-appear 0.4s ease-out;
+    }
+    .pad.appeared {
+      animation: none;
+      transform: rotate(var(--rot, 0deg)) scale(var(--scale, 1));
+    }
+    @keyframes pad-appear {
+      0%   { transform: scale(calc(var(--scale, 1) * 0.3)) rotate(var(--rot, 0deg)); opacity: 0; }
+      70%  { transform: scale(calc(var(--scale, 1) * 1.08)) rotate(var(--rot, 0deg)); }
+      100% { transform: scale(var(--scale, 1)) rotate(var(--rot, 0deg)); opacity: 1; }
+    }
+
+    /* Цветок на кувшинке */
+    .pad-flower {
+      position: absolute;
+      font-size: clamp(20px, 4.5vw, 30px);
+      filter: drop-shadow(0 2px 2px rgba(0,0,0,0.3));
+      pointer-events: none;
+      z-index: 3;
+      line-height: 1;
+      animation: flower-pop 0.5s 0.15s cubic-bezier(0.34, 1.56, 0.64, 1) backwards;
+    }
+    @keyframes flower-pop {
+      0%  { transform: scale(0); }
+      100% { transform: scale(1); }
+    }
+
+    /* Круги на воде */
+    .ripple {
+      position: absolute;
+      inset: -20%;
+      border-radius: 50%;
+      border: 3px solid rgba(255, 255, 255, 0.7);
+      pointer-events: none;
+      animation: ripple 0.8s ease-out forwards;
+      z-index: 0;
+    }
+    .ripple.second { animation-delay: 0.15s; }
+    @keyframes ripple {
+      0%   { transform: scale(0.4); opacity: 0.9; }
+      100% { transform: scale(1.6); opacity: 0; }
+    }
+
+    /* Лягушка — верхний слой, не обрезается */
+    .frog {
+      position: absolute;
+      inset: 0;
+      margin: auto;
+      width: 62%;
+      height: 62%;
+      border-radius: 50%;
+      z-index: 4;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.35), inset -4px -6px 8px rgba(0,0,0,0.18), inset 3px 4px 6px rgba(255,255,255,0.35);
+      border: 2px solid rgba(255,255,255,0.85);
+      pointer-events: none;
+      animation: frog-pop 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    @keyframes frog-pop {
+      0%   { transform: scale(0.2) translateY(-14px); opacity: 0; }
+      70%  { transform: scale(1.15) translateY(2px); }
+      100% { transform: scale(1) translateY(0); opacity: 1; }
+    }
+    .frog .eye {
+      position: absolute;
+      top: -6px;
+      width: 38%;
+      height: 38%;
+      background: #fff;
+      border-radius: 50%;
+      border: 2px solid rgba(0,0,0,0.15);
+      box-shadow: inset 0 -2px 3px rgba(0,0,0,0.1);
+    }
+    .frog .eye.left  { left: 4%; }
+    .frog .eye.right { right: 4%; }
+    .frog .eye::after {
+      content: '';
+      position: absolute;
+      bottom: 12%;
+      left: 28%;
+      width: 44%;
+      height: 44%;
+      background: #222;
+      border-radius: 50%;
+    }
+
+    /* Подсветка допустимых клеток — в цвете игрока (--hl) */
+    .cell.highlight { z-index: 5; }
+    .cell.highlight .num {
+      color: #fff;
+      text-shadow: 0 0 8px var(--hl), 0 1px 2px rgba(0,40,60,0.5);
+    }
+    .cell.highlight::before {
+      content: '';
+      position: absolute;
+      inset: -18%;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--hl-glow, rgba(255, 235, 59, 0.55)) 0%, transparent 72%);
+      animation: glow-pulse 0.9s infinite;
+      z-index: 6;
+      pointer-events: none;
+    }
+    .cell.highlight::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 3px solid var(--hl);
+      box-shadow: 0 0 12px var(--hl), inset 0 0 12px var(--hl);
+      animation: ring-pulse 0.9s infinite;
+      z-index: 7;
+      pointer-events: none;
+    }
+    @keyframes glow-pulse {
+      0%, 100% { opacity: 0.55; transform: scale(0.95); }
+      50%      { opacity: 1; transform: scale(1.05); }
+    }
+    @keyframes ring-pulse {
+      0%, 100% { opacity: 0.7; transform: scale(0.98); }
+      50%      { opacity: 1; transform: scale(1.04); }
+    }
+
+    /* ===== Панели ===== */
+    #controls { display: flex; flex-direction: column; gap: 12px; }
+    .panel {
+      background: rgba(255,255,255,0.82);
+      backdrop-filter: blur(6px);
+      padding: 14px;
+      border-radius: 18px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+    }
+
+    #turn-indicator {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .turn-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 3px solid rgba(255,255,255,0.9);
+      box-shadow: 0 3px 8px rgba(0,0,0,0.25), inset -3px -5px 6px rgba(0,0,0,0.18), inset 3px 4px 6px rgba(255,255,255,0.35);
+      position: relative;
+      flex-shrink: 0;
+    }
+    .turn-avatar .eye {
+      position: absolute;
+      top: 2px;
+      width: 34%;
+      height: 34%;
+      background: #fff;
+      border-radius: 50%;
+      border: 1px solid rgba(0,0,0,0.12);
+    }
+    .turn-avatar .eye.left  { left: 8%; }
+    .turn-avatar .eye.right { right: 8%; }
+    .turn-avatar .eye::after {
+      content: '';
+      position: absolute;
+      bottom: 10%;
+      left: 26%;
+      width: 46%;
+      height: 46%;
+      background: #222;
+      border-radius: 50%;
+    }
+    .turn-text { font-weight: bold; font-size: 17px; }
+
+    /* Кубики */
+    #dice-panel { text-align: center; }
+    .dice-row { margin: 6px 0 4px; }
+    .dice {
+      display: inline-grid;
+      width: 54px;
+      height: 54px;
+      background: linear-gradient(145deg, #ffffff, #e8e8e8);
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.25), inset 0 -3px 5px rgba(0,0,0,0.08);
+      margin: 0 7px;
+      padding: 8px;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(3, 1fr);
+    }
+    .dice.rolling { animation: dice-shake 0.5s; }
+    @keyframes dice-shake {
+      0%   { transform: rotate(0) scale(1); }
+      25%  { transform: rotate(-18deg) scale(1.1); }
+      50%  { transform: rotate(14deg) scale(1.12); }
+      75%  { transform: rotate(-8deg) scale(1.06); }
+      100% { transform: rotate(0) scale(1); }
+    }
+    .pip {
+      width: 9px;
+      height: 9px;
+      background: radial-gradient(circle at 35% 35%, #555, #1c1c1c);
+      border-radius: 50%;
+      place-self: center;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 13px;
+      font-size: 16px;
+      font-weight: bold;
+      color: #fff;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      margin-top: 10px;
+      background: linear-gradient(180deg, #37474f, #1f2b31);
+      box-shadow: 0 4px 0 #10171b, 0 6px 12px rgba(0,0,0,0.25);
+      transition: transform 0.08s, box-shadow 0.08s;
+    }
+    .btn:active { transform: translateY(3px); box-shadow: 0 1px 0 #10171b; }
+    .btn:disabled {
+      background: linear-gradient(180deg, #b0bec5, #90a4ae);
+      box-shadow: 0 4px 0 #78909c;
+      cursor: not-allowed;
+    }
+    #skip-turn { display: none; background: linear-gradient(180deg, #78909c, #546e7a); box-shadow: 0 4px 0 #3e525b, 0 6px 12px rgba(0,0,0,0.25); }
+
+    #status-panel { font-size: 14.5px; color: #33525e; line-height: 1.45; min-height: 60px; }
+    #wins-panel { font-size: 14px; color: #33525e; }
+    .win-dot, .draw-dot {
+      display: inline-block;
+      width: 15px;
+      height: 15px;
+      border-radius: 50%;
+      border: 2px solid rgba(255,255,255,0.9);
+      box-shadow: 0 1px 3px rgba(0,0,0,0.25);
+      vertical-align: middle;
+      margin: 0 3px 0 8px;
+    }
+
+    /* ===== Стартовый экран ===== */
+    #setup-screen {
+      position: fixed;
+      inset: 0;
+      background: linear-gradient(160deg, #cdeffd 0%, #8fd3f4 60%, #6fc2ea 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 18px;
+      z-index: 100;
+      text-align: center;
+      padding: 20px;
+    }
+    #setup-screen h2 { margin: 0; font-size: 30px; text-shadow: 0 2px 0 #fff, 0 4px 8px rgba(0,0,0,0.12); }
+    .setup-frog { font-size: 56px; filter: drop-shadow(0 6px 8px rgba(0,0,0,0.25)); animation: bob 2s ease-in-out infinite; }
+    @keyframes bob {
+      0%, 100% { transform: translateY(0); }
+      50%      { transform: translateY(-10px); }
+    }
+    .setup-buttons { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; max-width: 480px; }
+    .setup-buttons button {
+      padding: 16px 24px;
+      font-size: 18px;
+      font-weight: bold;
+      border: 3px solid rgba(255,255,255,0.9);
+      border-radius: 16px;
+      cursor: pointer;
+      box-shadow: 0 6px 0 rgba(0,0,0,0.22), 0 10px 18px rgba(0,0,0,0.18);
+      transition: transform 0.1s, box-shadow 0.1s;
+    }
+    .setup-buttons button:hover { transform: translateY(-3px); }
+    .setup-buttons button:active { transform: translateY(2px); box-shadow: 0 2px 0 rgba(0,0,0,0.22); }
+
+    #draw-stats {
+      font-size: 14px;
+      color: #2c4a56;
+      max-width: 380px;
+      line-height: 1.6;
+      background: rgba(255,255,255,0.65);
+      padding: 8px 16px;
+      border-radius: 12px;
+    }
+
+    #random-screen { display: none; flex-direction: column; align-items: center; gap: 18px; }
+    #wheel-box {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      border: 6px solid rgba(255,255,255,0.95);
+      box-shadow: 0 10px 24px rgba(0,0,0,0.3), inset -6px -10px 14px rgba(0,0,0,0.2), inset 6px 8px 12px rgba(255,255,255,0.3);
+      transition: background-color 0.09s;
+      position: relative;
+    }
+    #wheel-box .eye {
+      position: absolute;
+      top: 12px;
+      width: 26%;
+      height: 26%;
+      background: #fff;
+      border-radius: 50%;
+      border: 1px solid rgba(0,0,0,0.1);
+    }
+    #wheel-box .eye.left  { left: 14px; }
+    #wheel-box .eye.right { right: 14px; }
+    #wheel-box .eye::after {
+      content: '';
+      position: absolute;
+      bottom: 10%;
+      left: 26%;
+      width: 46%;
+      height: 46%;
+      background: #222;
+      border-radius: 50%;
+    }
+    #random-result {
+      font-size: 22px;
+      font-weight: bold;
+      min-height: 30px;
+      text-shadow: 0 1px 0 #fff;
+    }
+
+    /* ===== Победа ===== */
+    #winner-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 50, 65, 0.55);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 300;
+    }
+    #winner-card {
+      background: linear-gradient(180deg, #fffef5, #fff3cd);
+      border-radius: 24px;
+      padding: 30px 34px;
+      text-align: center;
+      font-weight: bold;
+      font-size: 22px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+      animation: card-in 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+      max-width: 90%;
+    }
+    @keyframes card-in {
+      0%  { transform: scale(0.4) rotate(-6deg); opacity: 0; }
+      100% { transform: scale(1) rotate(0); opacity: 1; }
+    }
+    #winner-card .btn { width: auto; padding: 12px 24px; }
+    .confetti {
+      position: absolute;
+      top: -20px;
+      width: 10px;
+      height: 16px;
+      border-radius: 3px;
+      animation: confetti-fall linear forwards;
+    }
+    @keyframes confetti-fall {
+      to { transform: translateY(110vh) rotate(720deg); opacity: 0.9; }
+    }
+
+    /* ===== Уведомление ===== */
+    #toast {
+      position: fixed;
+      top: 18px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-24px);
+      background: rgba(33, 47, 54, 0.92);
+      color: #fff;
+      padding: 12px 20px;
+      border-radius: 14px;
+      font-size: 14.5px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s, transform 0.25s;
+      z-index: 200;
+      max-width: 92%;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+    #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* Кнопка звука доступна и на стартовом экране, и во время партии */
+    #sound-toggle {
+      position: fixed;
+      right: 14px;
+      bottom: 14px;
+      z-index: 400;
+      padding: 10px 14px;
+      border: 2px solid rgba(255,255,255,0.85);
+      border-radius: 14px;
+      background: rgba(23,50,63,0.9);
+      color: #fff;
+      font: bold 14px 'Trebuchet MS', 'Segoe UI', Arial, sans-serif;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    #sound-toggle:focus-visible { outline: 3px solid #ffca28; outline-offset: 3px; }
+    #sound-toggle:hover { background: #254b60; }
+  </style>
+</head>
+<body>
+  <h1>🐸 Лягушки</h1>
+  <button type="button" id="sound-toggle" aria-pressed="true" aria-label="Выключить звуки" title="Включить или выключить звуки">🔊 Звук: вкл.</button>
+
+  <!-- Стартовый экран -->
+  <div id="setup-screen">
+    <div id="setup-choice" style="display:flex; flex-direction:column; align-items:center; gap:18px;">
+      <div class="setup-frog">🐸</div>
+      <h2>Сколько игроков?</h2>
+      <div class="setup-buttons" id="setup-buttons"></div>
+      <div id="draw-stats"></div>
+    </div>
+    <div id="random-screen">
+      <h2 id="random-title">Кто ходит первым?</h2>
+      <div id="wheel-box"><div class="eye left"></div><div class="eye right"></div></div>
+      <div id="random-result"></div>
+    </div>
+  </div>
+
+  <div id="game-area">
+    <div id="pond-wrap">
+      <div id="pond"></div>
+    </div>
+    <div id="controls">
+      <div class="panel" id="turn-indicator">
+        <div class="turn-avatar" id="turn-color"><div class="eye left"></div><div class="eye right"></div></div>
+        <span class="turn-text" id="turn-text"></span>
+      </div>
+      <div class="panel" id="dice-panel">
+        <div style="font-size: 15px; font-weight: bold; color:#33525e;">Бросок кубиков</div>
+        <div class="dice-row">
+          <div class="dice" id="dice1"></div>
+          <div class="dice" id="dice2"></div>
+        </div>
+        <button class="btn" id="roll-dice">Бросить кубики</button>
+        <button class="btn" id="skip-turn">Пропустить ход</button>
+      </div>
+      <div class="panel" id="status-panel"></div>
+      <div class="panel" id="wins-panel"></div>
+    </div>
+  </div>
+
+  <div id="toast"></div>
+
+  <!-- Оверлей победы -->
+  <div id="winner-overlay">
+    <div id="winner-card"></div>
+  </div>
+
+  <script>
+    const pond = document.getElementById('pond');
+    const dice1El = document.getElementById('dice1');
+    const dice2El = document.getElementById('dice2');
+    const rollBtn = document.getElementById('roll-dice');
+    const skipBtn = document.getElementById('skip-turn');
+    const turnColorEl = document.getElementById('turn-color');
+    const turnTextEl = document.getElementById('turn-text');
+    const statusEl = document.getElementById('status-panel');
+    const winsEl = document.getElementById('wins-panel');
+    const toastEl = document.getElementById('toast');
+    const setupScreen = document.getElementById('setup-screen');
+    const setupChoice = document.getElementById('setup-choice');
+    const setupButtons = document.getElementById('setup-buttons');
+    const drawStatsEl = document.getElementById('draw-stats');
+    const randomScreen = document.getElementById('random-screen');
+    const randomTitle = document.getElementById('random-title');
+    const wheelBox = document.getElementById('wheel-box');
+    const randomResult = document.getElementById('random-result');
+    const winnerOverlay = document.getElementById('winner-overlay');
+    const winnerCard = document.getElementById('winner-card');
+
+
+    // ===== Звуки (Web Audio API): никаких внешних аудиофайлов =====
+    const soundToggle = document.getElementById('sound-toggle');
+    let soundEnabled = true;
+    let audioContext = null;
+    try {
+      soundEnabled = localStorage.getItem('frogGameSound') !== 'off';
+    } catch (_) { /* В некоторых режимах file:// localStorage недоступен */ }
+
+    function updateSoundToggle() {
+      soundToggle.textContent = soundEnabled ? '🔊 Звук: вкл.' : '🔇 Звук: выкл.';
+      soundToggle.setAttribute('aria-pressed', String(soundEnabled));
+      soundToggle.setAttribute('aria-label', soundEnabled ? 'Выключить звуки' : 'Включить звуки');
+    }
+
+    function getAudioContext() {
+      if (!soundEnabled) return null;
+      const AudioClass = window.AudioContext || window.webkitAudioContext;
+      if (!AudioClass) return null;
+      try {
+        if (!audioContext) audioContext = new AudioClass();
+        if (audioContext.state === 'suspended') {
+          audioContext.resume().catch(() => {});
+        }
+        return audioContext;
+      } catch (_) { return null; }
+    }
+
+    function soundTone(freq, duration = 0.12, type = 'sine', volume = 0.035, delay = 0, endFreq = freq) {
+      const ctx = getAudioContext();
+      if (!ctx) return;
+      const start = ctx.currentTime + delay;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(Math.max(1, freq), start);
+      if (endFreq !== freq) osc.frequency.exponentialRampToValueAtTime(Math.max(1, endFreq), start + duration);
+      gain.gain.setValueAtTime(0.0001, start);
+      gain.gain.exponentialRampToValueAtTime(volume, start + Math.min(0.009, duration / 3));
+      gain.gain.exponentialRampToValueAtTime(0.0001, start + duration);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(start);
+      osc.stop(start + duration + 0.015);
+    }
+
+    function waterSplash(duration = 0.18, volume = 0.045, delay = 0) {
+      const ctx = getAudioContext();
+      if (!ctx) return;
+      const length = Math.ceil(ctx.sampleRate * duration);
+      const buffer = ctx.createBuffer(1, length, ctx.sampleRate);
+      const data = buffer.getChannelData(0);
+      for (let i = 0; i < length; i++) data[i] = Math.random() * 2 - 1;
+      const source = ctx.createBufferSource();
+      const filter = ctx.createBiquadFilter();
+      const gain = ctx.createGain();
+      const start = ctx.currentTime + delay;
+      source.buffer = buffer;
+      filter.type = 'bandpass';
+      filter.frequency.setValueAtTime(1500, start);
+      filter.frequency.exponentialRampToValueAtTime(400, start + duration);
+      filter.Q.value = 0.8;
+      gain.gain.setValueAtTime(0.0001, start);
+      gain.gain.exponentialRampToValueAtTime(volume, start + 0.012);
+      gain.gain.exponentialRampToValueAtTime(0.0001, start + duration);
+      source.connect(filter);
+      filter.connect(gain);
+      gain.connect(ctx.destination);
+      source.start(start);
+      source.stop(start + duration);
+    }
+
+    function playSound(kind) {
+      if (!soundEnabled) return;
+      switch (kind) {
+        case 'select':
+          soundTone(530, 0.07, 'sine', 0.035, 0, 690);
+          break;
+        case 'randomTick':
+          soundTone(470, 0.035, 'triangle', 0.012, 0, 370);
+          break;
+        case 'randomResult':
+          soundTone(440, 0.12, 'sine', 0.045);
+          soundTone(554, 0.12, 'sine', 0.045, 0.13);
+          soundTone(659, 0.24, 'sine', 0.05, 0.26);
+          break;
+        case 'dice':
+          for (let i = 0; i < 9; i++) {
+            soundTone(210 + (i % 4) * 63, 0.038, 'triangle', 0.026, i * 0.052, 140);
+          }
+          soundTone(620, 0.10, 'sine', 0.028, 0.49, 500);
+          break;
+        case 'double':
+          soundTone(640, 0.09, 'sine', 0.045, 0.58);
+          soundTone(840, 0.18, 'sine', 0.045, 0.69);
+          break;
+        case 'remove':
+          waterSplash(0.28, 0.085);
+          soundTone(310, 0.24, 'triangle', 0.05, 0, 105);
+          break;
+        case 'error':
+          soundTone(175, 0.16, 'triangle', 0.042, 0, 125);
+          break;
+        case 'skip':
+          soundTone(300, 0.10, 'sine', 0.028, 0, 240);
+          break;
+        case 'turn':
+          soundTone(480, 0.085, 'sine', 0.020);
+          soundTone(600, 0.11, 'sine', 0.022, 0.095);
+          break;
+        case 'win':
+          soundTone(523, 0.19, 'sine', 0.060);
+          soundTone(659, 0.19, 'sine', 0.060, 0.18);
+          soundTone(784, 0.19, 'sine', 0.065, 0.36);
+          soundTone(1047, 0.56, 'sine', 0.068, 0.54);
+          soundTone(523, 0.48, 'triangle', 0.023, 0.54);
+          break;
+      }
+    }
+
+    soundToggle.addEventListener('click', () => {
+      soundEnabled = !soundEnabled;
+      updateSoundToggle();
+      try { localStorage.setItem('frogGameSound', soundEnabled ? 'on' : 'off'); } catch (_) {}
+      if (soundEnabled) playSound('select');
+    });
+    updateSoundToggle();
+
+    // Вшитая SVG-кувшинка (ваша версия — оставьте как есть)
+    const LILY_SVG = `<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_Слой_1" data-name="Слой 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 734.21 761.34">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #b9e065;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: #f2ffcf;
+        opacity: .22;
+      }
+
+      .cls-3 {
+        fill: #8abc3e;
+      }
+
+      .cls-4 {
+        fill: #b0da5f;
+      }
+    </style>
+  </defs>
+  <path class="cls-3" d="m303.16,1.84C197.03,18.89,0,123.92,0,347.71s127.74,411.44,370.04,413.61,358.81-155.21,364.09-400.02S499.53-8.58,445.83.46s-34.3,385.04-56.62,393.04c-22.31,8-6.79-291-86.05-391.66Z"/>
+  <path class="cls-1" d="m320.62,307.03c-132.02-125.75-179.89-143.89-200.02-96.28-20.12,47.61,23.6,107.17,131.82,136.56,108.23,29.39,95.86-13.93,68.19-40.28Z"/>
+  <path class="cls-1" d="m282.39,388.74c-162.04-3.67-228.53,18.5-222.13,69.4,6.4,50.9,113.78,12.97,190-25.67,76.21-38.63,32.13-43.74,32.13-43.74Z"/>
+  <path class="cls-1" d="m350.76,433.46c-23.56-13.85-198.77,44.6-144.32,126.19,54.45,81.6,150.81,123.03,163.61,78.19,12.8-44.84,4.28-190.54-19.29-204.38Z"/>
+  <path class="cls-1" d="m419.63,447.58c-29.11,6.37-12.13,117.3,33.94,159.08,46.07,41.78,151.56,6.46,172.38-36.69,20.82-43.15-206.32-122.39-206.32-122.39Z"/>
+  <path class="cls-1" d="m448.43,395.38c30.86,17.4,206.38,17.38,225.89,2.98,19.5-14.4,26.5-48.12-13.37-88.29-39.88-40.17-233.81,73.3-212.51,85.31Z"/>
+  <path class="cls-1" d="m569.44,164.74c7.73-.59,16.11-.39,19.76,7.3,3.8,7.99-.77,15.27-5.57,22.48-12.65,18.98-29.73,33.13-46.78,47.24-18.89,15.63-38.19,30.78-57.89,45.29-14.28,10.52-29.48,19.72-44.33,29.4-2.67,1.74-5.73,3.63-8.74.77-2.86-2.72-.66-5.93.31-8.39,9.98-25.45,24.18-48.18,41.07-69.43,12.44-15.64,25.88-30.2,40.85-43.03,15.01-12.86,31.44-23.92,50.32-30.19,3.46-1.15,7.32-.99,11-1.44Z"/>
+  <path class="cls-4" d="m369.15,394.36c-6.27-59.38-7.22-255.81-53.64-352.54,0,0,3-15.38-31.29-13.39S134.94,60.17,56.27,181.21c-78.67,121.03-74.01,484.02,319.53,507.4,393.54,23.37,348.45-418.09,306.95-486.05-41.5-67.97-111.31-148.86-206.01-181.33,0,0-38.22-14.61-43.26,39.95s-16.81,351.41-24.04,368.67-34.03,23.91-40.29-35.47Z"/>
+  <path class="cls-3" d="m399.88,747.5c-11.11-92.78-23.99-185.51-7.09-280.72,3.98,5.73,10.75,267.23,7.09,280.72Z"/>
+  <path class="cls-3" d="m331.55,719.08c10.08-100.38,18.29-201.46,58.53-292.52,2.86,7.6-51.5,280.14-58.53,292.52Z"/>
+  <path class="cls-3" d="m322.62,375.3c-6.09,2.46-11.97-.2-17.62-1.57-34.66-8.43-69.24-17.01-104.52-22.62-26.6-4.23-53.05-8.8-80.08-7.94-1.7.05-3.57.31-4.88-1.1.69-2.27,2.19-1.93,3.39-1.96,20.65-.6,41.32-1.79,61.96-1.53,18.74.24,37.71.49,56.15,3.55,28.65,4.76,56.78,12.36,82.15,27.93,1.77,1.09,3.77,2.12,3.45,5.24Z"/>
+  <path class="cls-3" d="m689.54,555.39c-27.87,3.8-235.21-80.95-263.41-107.89,47.63,12.6,91.81,28.05,135.71,44.71,44.15,16.75,86.06,37.76,127.7,63.18Z"/>
+  <path class="cls-3" d="m631.45,228.51c-59.53,42.58-122.52,81.03-184.38,125.6,11.01-28.19,133.72-111.01,184.38-125.6Z"/>
+  <path class="cls-3" d="m724.21,314.5c-90.58,17.37-183.18,28.67-277.46,47.04,26.72-24.95,211-55.43,277.46-47.04Z"/>
+  <path class="cls-3" d="m344.4,441.51c-59.53,42.58-122.52,81.03-184.38,125.6,11.01-28.19,133.72-111.01,184.38-125.6Z"/>
+  <path class="cls-2" d="m406.91,92.44c13.83-53.45-168.69-54.1-269.49,16.1C36.63,178.74,5.13,375.82,53.98,424.76c48.84,48.94,352.94-332.31,352.94-332.31Z"/>
+</svg>`;
+    const LILY_IMAGE = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(LILY_SVG);
+
+    const allPlayers = [
+      { id: 'red',    name: 'Красный',    color: '#ff5252' },
+      { id: 'yellow', name: 'Жёлтый',     color: '#ffca28' },
+      { id: 'green',  name: 'Зелёный',    color: '#66bb6a' },
+      { id: 'blue',   name: 'Синий',      color: '#42a5f5' },
+      { id: 'purple', name: 'Фиолетовый', color: '#ab47bc' },
+      { id: 'white',  name: 'Белый',      color: '#f5f5f5', hl: '#bdbdbd' } // серый, чтобы белая подсветка не терялась на воде
+    ];
+
+    let players = [];
+    let currentPlayerIdx = 0;
+    let dice1 = null, dice2 = null;
+    let canSelect = false;
+    let extraTurn = false;
+    let toastTimer = null;
+    let board = [];
+    const wins = {};
+    const drawStats = {};
+    const flowerCells = {};
+    const padLooks = {};
+    let lilyAvailable = true;
+
+    function getCellNumber(row, col) {
+      const rows = [
+        [1, 12, 13, 14, 15, 16],
+        [21, 2, 23, 24, 25, 26],
+        [31, 32, 3, 34, 35, 36],
+        [41, 42, 43, 4, 45, 46],
+        [51, 52, 53, 54, 5, 56],
+        [61, 62, 63, 64, 65, 6]
+      ];
+      return rows[row][col];
+    }
+
+    function possibleNums() {
+      if (dice1 === null) return [];
+      if (dice1 === dice2) return [dice1];
+      return [dice1 * 10 + dice2, dice2 * 10 + dice1];
+    }
+
+    function cellsForNums(nums) {
+      return Array.from(document.querySelectorAll('.cell'))
+        .filter(c => nums.includes(parseInt(c.dataset.num)));
+    }
+
+    function showToast(text, duration) {
+      toastEl.textContent = text;
+      toastEl.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove('show'), duration || 2200);
+    }
+
+    // Криптографически честный случайный индекс от 0 до max-1
+    function secureRandomIdx(max) {
+      if (window.crypto && window.crypto.getRandomValues) {
+        const limit = Math.floor(4294967296 / max) * max;
+        const arr = new Uint32Array(1);
+        let v;
+        do {
+          window.crypto.getRandomValues(arr);
+          v = arr[0];
+        } while (v >= limit);
+        return v % max;
+      }
+      return Math.floor(Math.random() * max);
+    }
+
+    // ===== Цветочки =====
+    function assignFlowers() {
+      for (const k in flowerCells) delete flowerCells[k];
+      const flowerTypes = ['🌸', '🌺', '🌼'];
+      const corners = ['tl', 'tr', 'bl', 'br'];
+      const chosen = new Set();
+      while (chosen.size < 5) {
+        chosen.add(secureRandomIdx(36));
+      }
+      chosen.forEach(idx => {
+        flowerCells[idx] = {
+          type: flowerTypes[secureRandomIdx(flowerTypes.length)],
+          corner: corners[secureRandomIdx(corners.length)]
+        };
+      });
+    }
+
+    function flowerHTML(idx) {
+      const f = flowerCells[idx];
+      if (!f) return '';
+      const pos = {
+        tl: 'top:2%; left:2%; transform:rotate(-12deg);',
+        tr: 'top:2%; right:2%; transform:rotate(14deg);',
+        bl: 'bottom:2%; left:2%; transform:rotate(10deg);',
+        br: 'bottom:2%; right:2%; transform:rotate(-9deg);'
+      }[f.corner];
+      return '<span class="pad-flower" style="' + pos + '">' + f.type + '</span>';
+    }
+
+    // ===== Кубики с точками =====
+    const pipLayouts = {
+      1: [4],
+      2: [0, 8],
+      3: [0, 4, 8],
+      4: [0, 2, 6, 8],
+      5: [0, 2, 4, 6, 8],
+      6: [0, 2, 3, 5, 6, 8]
+    };
+    function setDice(el, n) {
+      el.innerHTML = '';
+      if (n === null) return;
+      const cells = Array(9).fill(null);
+      pipLayouts[n].forEach(i => cells[i] = true);
+      cells.forEach(has => {
+        const d = document.createElement('div');
+        if (has) d.className = 'pip';
+        el.appendChild(d);
+      });
+    }
+
+    function renderDrawStats() {
+      const total = Object.values(drawStats).reduce((a, b) => a + b, 0);
+      if (total === 0) {
+        drawStatsEl.innerHTML = '';
+        return;
+      }
+      let html = 'Жребий выбирал первым (' + total + ' раз):';
+      allPlayers.forEach(p => {
+        const n = drawStats[p.id] || 0;
+        if (n > 0) {
+          html += '<span class="draw-dot" style="background:' + p.color + '"></span>' + n;
+        }
+      });
+      drawStatsEl.innerHTML = html;
+    }
+
+    // ===== Стартовый экран =====
+    function showSetup() {
+      setupScreen.style.display = 'flex';
+      setupChoice.style.display = 'flex';
+      randomScreen.style.display = 'none';
+      renderDrawStats();
+      setupButtons.innerHTML = '';
+      for (let n = 2; n <= 6; n++) {
+        const btn = document.createElement('button');
+        btn.textContent = n + ' ' + (n === 2 ? 'игрока' : 'игроков');
+        const mainColor = allPlayers[n - 1].color;
+        btn.style.background = mainColor;
+        const lightColors = ['#ffca28', '#66bb6a', '#f5f5f5'];
+        if (lightColors.includes(mainColor)) {
+          btn.style.color = '#263238';
+          btn.style.textShadow = 'none';
+        } else {
+          btn.style.color = '#fff';
+          btn.style.textShadow = '0 1px 2px rgba(0,0,0,0.4)';
+        }
+        btn.onclick = () => startRandomizer(n);
+        setupButtons.appendChild(btn);
+      }
+    }
+
+    // ===== Рандомайзер первого хода =====
+    function startRandomizer(count) {
+      playSound('select');
+      players = allPlayers.slice(0, count);
+      setupChoice.style.display = 'none';
+      randomScreen.style.display = 'flex';
+      randomResult.textContent = '';
+      randomTitle.textContent = 'Кто ходит первым?';
+
+      const winnerIdx = secureRandomIdx(players.length);
+      drawStats[players[winnerIdx].id] = (drawStats[players[winnerIdx].id] || 0) + 1;
+
+      let i = 0;
+      const spin = setInterval(() => {
+        wheelBox.style.backgroundColor = players[i % players.length].color;
+        if (i % 3 === 0) playSound('randomTick');
+        i++;
+      }, 90);
+
+      setTimeout(() => {
+        clearInterval(spin);
+        playSound('randomResult');
+        wheelBox.style.backgroundColor = players[winnerIdx].color;
+        const winner = players[winnerIdx];
+        randomResult.textContent = 'Первым ходит ' + winner.name + '!';
+        randomResult.style.color = winner.color === '#f5f5f5' ? '#555' : winner.color;
+        randomTitle.textContent = 'Победитель жребия!';
+        setTimeout(() => startGame(winnerIdx), 1400);
+      }, 2200 + Math.random() * 800);
+    }
+
+    function startGame(firstIdx) {
+      currentPlayerIdx = firstIdx || 0;
+      dice1 = null;
+      dice2 = null;
+      canSelect = false;
+      extraTurn = false;
+      setupScreen.style.display = 'none';
+      winnerOverlay.style.display = 'none';
+      setDice(dice1El, null);
+      setDice(dice2El, null);
+      rollBtn.disabled = false;
+      skipBtn.style.display = 'none';
+      initBoard();
+      updateTurn();
+      renderWins();
+      setStatus(players[currentPlayerIdx].name + ' ходит первым! Бросьте кубики.');
+    }
+
+    // ===== Поле =====
+    function initBoard() {
+      board = Array.from({ length: 6 }, () => Array(6).fill(null));
+      assignFlowers();
+      pond.innerHTML = '';
+      for (let r = 0; r < 6; r++) {
+        for (let c = 0; c < 6; c++) {
+          const cell = document.createElement('div');
+          cell.className = 'cell';
+          const num = getCellNumber(r, c);
+          cell.dataset.row = r;
+          cell.dataset.col = c;
+          cell.dataset.num = num;
+          padLooks[r + '-' + c] = {
+            rot: secureRandomIdx(360),
+            scale: 0.85 + Math.random() * 0.3
+          };
+
+          const numEl = document.createElement('span');
+          numEl.className = 'num';
+          numEl.textContent = num;
+          cell.appendChild(numEl);
+
+          cell.addEventListener('click', () => handleCellClick(cell));
+          pond.appendChild(cell);
+        }
+      }
+    }
+
+    function setStatus(html) {
+      statusEl.innerHTML = html;
+    }
+
+    function renderWins() {
+      let html = '<b>Победы:</b>';
+      players.forEach(p => {
+        const n = wins[p.id] || 0;
+        html += '<span class="win-dot" style="background:' + p.color + '"></span>' + n;
+      });
+      winsEl.innerHTML = html;
+    }
+
+    // ===== Обновление цвета подсветки под текущего игрока =====
+    function updateTurn() {
+      const p = players[currentPlayerIdx];
+      turnColorEl.style.background = p.color;
+      turnTextEl.textContent = 'Ход: ' + p.name;
+      turnTextEl.style.color = p.color === '#f5f5f5' ? '#555' : p.color;
+      // Подсветка клеток — в цвете игрока
+      const hl = p.hl || p.color;
+      document.documentElement.style.setProperty('--hl', hl);
+    }
+
+    // ===== Круги на воде =====
+    function spawnRipples(cell) {
+      cell.querySelectorAll('.ripple').forEach(r => r.remove());
+      const r1 = document.createElement('div');
+      r1.className = 'ripple';
+      const r2 = document.createElement('div');
+      r2.className = 'ripple second';
+      cell.appendChild(r1);
+      cell.appendChild(r2);
+      setTimeout(() => { r1.remove(); r2.remove(); }, 1200);
+    }
+
+    // ===== Появление / исчезновение кувшинки =====
+    function showLily(cell) {
+      if (!cell.querySelector('.pad')) {
+        if (lilyAvailable) {
+          const img = document.createElement('img');
+          img.className = 'pad';
+          img.src = LILY_IMAGE;
+          img.alt = '';
+          const look = padLooks[cell.dataset.row + '-' + cell.dataset.col] || { rot: 0, scale: 1 };
+          img.style.setProperty('--rot', look.rot + 'deg');
+          img.style.setProperty('--scale', look.scale);
+          img.addEventListener('animationend', () => img.classList.add('appeared'), { once: true });
+          img.onerror = () => {
+            lilyAvailable = false;
+            img.remove();
+          };
+          cell.insertBefore(img, cell.firstChild);
+        }
+        cell.classList.add('has-pad');
+        const idx = parseInt(cell.dataset.row) * 6 + parseInt(cell.dataset.col);
+        const flower = flowerHTML(idx);
+        if (flower) cell.insertAdjacentHTML('beforeend', flower);
+        spawnRipples(cell);
+      }
+    }
+
+    function hideLily(cell) {
+      cell.querySelectorAll('.pad, .pad-flower').forEach(el => el.remove());
+      cell.classList.remove('has-pad');
+      spawnRipples(cell);
+    }
+
+    // ===== Кубики =====
+    function rollDice() {
+      if (canSelect) return;
+      playSound('dice');
+      dice1El.classList.remove('rolling');
+      dice2El.classList.remove('rolling');
+      void dice1El.offsetWidth;
+      dice1El.classList.add('rolling');
+      dice2El.classList.add('rolling');
+
+      dice1 = secureRandomIdx(6) + 1;
+      dice2 = secureRandomIdx(6) + 1;
+      setTimeout(() => {
+        setDice(dice1El, dice1);
+        setDice(dice2El, dice2);
+      }, 250);
+
+      canSelect = true;
+      rollBtn.disabled = true;
+      skipBtn.style.display = 'block';
+
+      if (dice1 === dice2) {
+        playSound('double');
+        extraTurn = true;
+        setStatus('Дубль ' + dice1 + ' и ' + dice2 + '!<br>Кликните клетку <b>' + dice1 + '</b>. После хода бросите снова.');
+      } else {
+        setStatus('Выпало <b>' + dice1 + '</b> и <b>' + dice2 + '</b>.<br>Выберите клетку: <b>' + possibleNums().join(' или ') + '</b>.');
+      }
+      setTimeout(highlightPossibleCells, 280);
+
+      const p = players[currentPlayerIdx];
+      const cells = cellsForNums(possibleNums());
+      const allOwn = cells.length > 0 && cells.every(c => board[+c.dataset.row][+c.dataset.col] === p.id);
+      if (allOwn) {
+        showToast('Все подходящие клетки заняты вашими лягушками — ход пропускается.', 2000);
+        setTimeout(() => { if (canSelect) nextTurn(); }, 1400);
+      }
+    }
+
+    function highlightPossibleCells() {
+      clearHighlight();
+      const nums = possibleNums();
+      document.querySelectorAll('.cell').forEach(cell => {
+        if (nums.includes(parseInt(cell.dataset.num))) {
+          cell.classList.add('highlight');
+          spawnRipples(cell);
+        }
+      });
+    }
+
+    function clearHighlight() {
+      document.querySelectorAll('.cell').forEach(c => c.classList.remove('highlight'));
+    }
+
+    // ===== Лягушки =====
+    function placeFrog(row, col, playerId) {
+      board[row][col] = playerId;
+      const cell = pond.querySelector('.cell[data-row="' + row + '"][data-col="' + col + '"]');
+      const p = players.find(x => x.id === playerId);
+      showLily(cell);
+
+      const frog = document.createElement('div');
+      frog.className = 'frog';
+      frog.style.background = p.color;
+      if (p.color === '#f5f5f5') frog.style.borderColor = '#bbb';
+      frog.innerHTML = '<div class="eye left"></div><div class="eye right"></div>';
+      cell.appendChild(frog);
+    }
+
+    function removeFrog(row, col) {
+      playSound('remove');
+      board[row][col] = null;
+      const cell = pond.querySelector('.cell[data-row="' + row + '"][data-col="' + col + '"]');
+      const frog = cell.querySelector('.frog');
+      if (frog) frog.remove();
+      hideLily(cell);
+    }
+
+    // ===== Клик по клетке =====
+    function handleCellClick(cell) {
+      if (!canSelect || winnerOverlay.style.display === 'flex') return;
+
+      const num = parseInt(cell.dataset.num);
+      const p = players[currentPlayerIdx];
+
+      if (!possibleNums().includes(num)) return;
+
+      const row = parseInt(cell.dataset.row);
+      const col = parseInt(cell.dataset.col);
+      const current = board[row][col];
+
+      if (current === null) {
+        placeFrog(row, col, p.id);
+        setStatus(p.name + ' занял клетку ' + num + '.');
+        if (checkWin(p.id)) return;
+        nextTurn();
+      } else if (current === p.id) {
+        playSound('error');
+        showToast('Вы не можете сбросить свою лягушку. Разместите лягушку в другом месте или пропустите ход.', 2400);
+      } else {
+        const victim = players.find(x => x.id === current);
+        removeFrog(row, col);
+        setStatus(p.name + ' скинул лягушку ' + victim.name + ' с клетки ' + num + '.');
+        nextTurn();
+      }
+    }
+
+    // ===== Проверка победы =====
+    function checkWin(player) {
+      const b = board;
+      for (let r = 0; r < 6; r++) {
+        for (let c = 0; c < 6; c++) {
+          if (b[r][c] !== player) continue;
+          if (c <= 3 && b[r][c+1] === player && b[r][c+2] === player) { declareWinner(player); return true; }
+          if (r <= 3 && b[r+1][c] === player && b[r+2][c] === player) { declareWinner(player); return true; }
+          if (r <= 3 && c <= 3 && b[r+1][c+1] === player && b[r+2][c+2] === player) { declareWinner(player); return true; }
+          if (r <= 3 && c >= 2 && b[r+1][c-1] === player && b[r+2][c-2] === player) { declareWinner(player); return true; }
+        }
+      }
+      return false;
+    }
+
+    function confettiBurst() {
+      const colors = ['#ff5252', '#ffca28', '#66bb6a', '#42a5f5', '#ab47bc', '#ff8a65'];
+      for (let i = 0; i < 60; i++) {
+        const conf = document.createElement('div');
+        conf.className = 'confetti';
+        conf.style.left = Math.random() * 100 + '%';
+        conf.style.background = colors[Math.floor(Math.random() * colors.length)];
+        conf.style.animationDuration = (2 + Math.random() * 2) + 's';
+        conf.style.animationDelay = Math.random() * 0.6 + 's';
+        conf.style.transform = 'rotate(' + Math.random() * 360 + 'deg)';
+        winnerOverlay.appendChild(conf);
+        setTimeout(() => conf.remove(), 4500);
+      }
+    }
+
+    function declareWinner(playerId) {
+      playSound('win');
+      const name = players.find(p => p.id === playerId).name;
+      wins[playerId] = (wins[playerId] || 0) + 1;
+      renderWins();
+
+      winnerCard.innerHTML = '<div style="font-size:52px; margin-bottom:6px;">🏆</div>' +
+        name + ' победил!<br><span style="font-size:16px; font-weight:normal;">Три лягушки в ряд!</span>';
+      const btnNew = document.createElement('button');
+      btnNew.className = 'btn';
+      btnNew.textContent = 'Новая игра (жребий решит, кто первый)';
+      btnNew.onclick = () => {
+        winnerOverlay.style.display = 'none';
+        showSetup();
+      };
+      winnerCard.appendChild(btnNew);
+      winnerOverlay.style.display = 'flex';
+      confettiBurst();
+
+      canSelect = false;
+      rollBtn.disabled = true;
+      skipBtn.style.display = 'none';
+      clearHighlight();
+      return true;
+    }
+
+    // ===== Переход хода =====
+    function nextTurn() {
+      clearHighlight();
+      canSelect = false;
+      dice1 = null;
+      dice2 = null;
+      setDice(dice1El, null);
+      setDice(dice2El, null);
+      skipBtn.style.display = 'none';
+
+      if (extraTurn) {
+        extraTurn = false;
+        setStatus('Дубль! ' + players[currentPlayerIdx].name + ' бросает кубики ещё раз.');
+        rollBtn.disabled = false;
+        return;
+      }
+
+      currentPlayerIdx = (currentPlayerIdx + 1) % players.length;
+      playSound('turn');
+      updateTurn();
+      setStatus('Бросьте кубики, чтобы сделать ход.');
+      rollBtn.disabled = false;
+    }
+
+    rollBtn.addEventListener('click', rollDice);
+    skipBtn.addEventListener('click', () => {
+      if (!canSelect) return;
+      playSound('skip');
+      showToast(players[currentPlayerIdx].name + ' пропускает ход.', 1500);
+      nextTurn();
+    });
+
+    showSetup();
+  </script>
+</body>
+</html>
